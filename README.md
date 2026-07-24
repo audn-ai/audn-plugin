@@ -2,12 +2,6 @@
 
 This repository contains plugin packages managed by [Speakeasy](https://getgram.ai). Each plugin bundles MCP servers for distribution via Claude Code, Cursor, and Codex marketplaces.
 
-## How this repo works
-
-- **Read-only access.** Collaborators are granted pull permission only. You can clone and inspect the repository, but you cannot push to it.
-- **Auto-managed by Speakeasy.** Each publish from the Speakeasy dashboard overwrites this repository's contents. Any manual edits, new branches, or local commits will be discarded on the next publish — make changes in Speakeasy instead.
-
-> **Required:** install the `audn-observability` plugin alongside any feature plugins to enable Speakeasy observability. Without it, your team will install MCP servers but tool events will not be reported to your Speakeasy dashboard.
 
 ## Plugins
 
