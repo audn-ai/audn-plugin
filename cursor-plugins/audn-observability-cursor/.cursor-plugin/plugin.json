@@ -1,0 +1,10 @@
+{
+  "name": "audn-observability-cursor",
+  "displayName": "Observability (Cursor)",
+  "description": "Speakeasy observability hooks for audn. Install this plugin to forward tool events to your team's Speakeasy dashboard.",
+  "version": "0.20.1784936300455",
+  "author": {
+    "name": "audn"
+  },
+  "homepage": "https://getgram.ai"
+}

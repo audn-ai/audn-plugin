@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "audnauth": {
+      "type": "http",
+      "url": "https://mcp.audn.ai/mcp/audn-rn8sx"
+    }
+  }
+}

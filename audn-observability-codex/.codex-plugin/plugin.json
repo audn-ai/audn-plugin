@@ -1,0 +1,10 @@
+{
+  "name": "audn-observability-codex",
+  "version": "0.20.1784936300455",
+  "description": "Speakeasy observability hooks for audn. Install this plugin to forward tool events to your team's Speakeasy dashboard.",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Observability (Codex)",
+    "shortDescription": "Speakeasy observability hooks"
+  }
+}

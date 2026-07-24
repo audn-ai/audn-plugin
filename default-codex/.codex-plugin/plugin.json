@@ -1,0 +1,8 @@
+{
+  "name": "default-codex",
+  "version": "0.1.1784936539329",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Default"
+  }
+}

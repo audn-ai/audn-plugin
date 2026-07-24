@@ -1,0 +1,11 @@
+{
+  "name": "audn-observability",
+  "displayName": "audn Observability",
+  "description": "Speakeasy observability hooks for audn. Install this plugin to forward tool events to your team's Speakeasy dashboard.",
+  "version": "0.20.1784936300455",
+  "author": {
+    "name": "audn",
+    "url": "https://getgram.ai"
+  },
+  "homepage": "https://getgram.ai"
+}
